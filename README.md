@@ -7,7 +7,7 @@ This project investigates the relationship between social media usage and differ
 The analysis focuses on identifying patterns and relationships between social media habits, sleep duration and other indicators like stress and academic performance.
 
 ## Dataset
-
+- Link: https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life
 - Observations: 4,500
 - Variables: 16
 - Survey that analyses how social media usage impacts daily life and wellbeing of students aged between 15 and 26
